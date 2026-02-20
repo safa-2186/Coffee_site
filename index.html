@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffeeroasters</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" 
+          rel="stylesheet">
+    <style type="text/tailwindcss">
+      @theme {
+
+        /* Colors */
+
+        --color-dark-cyan: #0E8784 ;
+        --color-dark-blue: #333D4B ;
+        --color-pale-orange: #FDD6BA ;
+        --color-light-cream: #FEFCF7 ;
+        --color-grey: #83888F ;
+        --color-cyan:#66D2CF ;
+        --color-disabled:#E2DEDB ;
+
+        /* Fonts */
+        
+        --font-fraunces: "Fraunces", serif;
+        --font-barlow: "Barlow", sans-serif;
+
+        /* Text-Size */
+
+        --text-10xl: 150px;
+        --text-10xl-line-height: 72px;
+
+        --text-7xl: 72px;
+        --text-7xl-line-height: 72px;
+
+        --text-4xl: 40px;
+        --text-4xl-line-height: 48px;
+
+        --text-3xl: 32px;
+        --text-3xl-line-height: 36px;
+
+        --text-2xl: 24px;
+        --text-2xl-line-height: 32px;
+
+        --text-base: 16px;
+        --text-base-line-height: 26px;
+
+        --text-xs: 12px;
+        --text-xs-line-height: 15px;
+
+
+      }
+
+      .flex-between {
+            @apply flex items-center justify-between
+        }
+
+      nav {@apply flex gap-[33px] text-xs font-bold text-grey tracking-[0.92] uppercase}
+      a {@apply hover:text-dark-cyan}
+      .flex-center {@apply flex items-center}
+      h1 {@apply text-7xl  font-barlow font-black }
+      h3 {@apply mb-[24px] font-black text-2xl }
+      body {@apply  leading-[26px] text-light-cream }
+      button {@apply bg-dark-cyan text-white px-[30px] py-[15px] font-black rounded-[6px] hover:bg-cyan}
+
+
+    </style>
+</head>
+
+<body class="bg-light-cream">
+
+    <header class="py-[44px] px-[81px] flex-between">
+
+        <img src="./images/logo.svg" alt="coffeeroasters" class="w-[235px] h-[26px]">
+        <nav>
+            <a href="/index.html">HOME</a>
+            <a href="/about-us.html">ABOUT US</a>
+            <a href="#">CREATE YOUR PLAN</a>
+        </nav>
+
+    </header>
+
+    <main class="mx-[81px] container mx-auto space-y-[92px]">
+
+
+        <section class="bg-[url('./images/coffee.jpg')] bg-cover h-[600px] text-white rounded-[10px] flex-center pl-[85px]">
+
+            <div class="max-w-[493px]">
+
+                 <h1 class="mb-[32px]">Great coffee made simple.</h1>
+
+                 <p class=" max-w-[445px] body mb-[56px]">Start your mornings with the world’s best coffees. Try our expertly curated artisan coffees from our best roasters delivered directly to your door, at your schedule.</p>  
+                 
+                 <button>Create your plan</button>
+
+            </div>
+        
+        </section>
+
+        <section>
+            <div class="text-center opacity-50 text-8xl font-black text-grey ">our collection</div>
+
+            <div class="grid grid-cols-4 gap-[37px]">
+
+                <div>
+                    <img src="./images/kopi1 copy.png" alt="" class="w-[255px] h-[193px]">
+                    <div class="mt-[35px] text-dark-blue">
+                        <h3>Gran Espresso</h3>
+                        <p class="font-normal text-[15px] leading-[25px] ">Light and flavorful blend with cocoa and black pepper for an intense experience</p>
+                    </div>
+                </div>
+
+                <div>
+                    <img src="./images/kopi2.png" alt="" class="w-[255px] h-[193px]">
+                    <div class="mt-[35px] text-dark-blue">
+                        <h3>Planalto</h3>
+                        <p class="font-normal text-[15px] leading-[25px] ">Brazilian dark roast with rich and velvety body, and hints of fruits and nuts</p>
+                    </div>
+                </div>
+
+                <div>
+                    <img src="./images/kopi3.png" alt="" class="w-[255px] h-[193px]">
+                    <div class="mt-[35px] text-dark-blue">
+                        <h3>Piccollo</h3>
+                        <p class="font-normal text-[15px] leading-[25px] ">Mild and smooth blend featuring notes of toasted almond and dried cherry</p>
+                    </div>
+                </div>
+
+                <div>
+                    <img src="./images/kopi4.png" alt="" class="w-[255px] h-[193px]">
+                    <div class="mt-[35px] text-dark-blue">
+                        <h3>Danche</h3>
+                        <p class="font-normal text-[15px] leading-[25px]">Ethiopian hand-harvested blend densely packed with vibrant fruit notes</p>
+                    </div>
+                </div>
+
+               
+
+            </div>
+        </section>
+
+        <!---->
+
+        <section class="bg-[#2C343E] h-[577px] rounded-[10px] flex flex-col items-center space-y-[86px] text-white">
+
+            <div class="max-w-[540px] space-y-[32px] pt-[100px] text-center ">
+
+              <h2 class="font-black text-[40px]">Why choose us?</h2>
+              <p class="font-normal text-[16px] body opacity-80">A large part of our role is choosing which particular coffees will be featured 
+                in our range. This means working closely with the best coffee growers to give 
+                you a more impactful experience on every level.</p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-[30px] px-[85px]">
+
+              <!--Card 1-->
+
+              <div class="rounded-[8px] bg-[#0E8784] pt-[72px] px-[48px] pb-[48px] flex flex-col items-center space-y-[56px]">
+
+                <img src="images/coffee-bean.svg" alt="coffee-bean" class="w-[72px] h-[72px]">
+                <div class="text-center">
+                  <h3>Best quality</h3>
+                  <p class="body opacity-80 ">Discover an endless variety of the world’s best artisan coffee from each of our roasters.</p>
+                </div>  
+
+              </div>
+
+              <!--Card 2-->
+
+              <div class="rounded-[8px] bg-[#0E8784] pt-[72px] px-[48px] pb-[48px] flex flex-col items-center space-y-[56px]">
+
+                <img src="images/Combined Shape (2).svg" alt="combined-shape" class="w-[72px] h-[72px]">
+                <div class="text-center">
+                  <h3>Exclusive benefits</h3>
+                  <p class="body opacity-80">Special offers and swag when you subscribe, including 30% off your first shipment.</p>
+                </div>  
+
+              </div>
+
+              <!--Card 3-->
+
+              <div class="rounded-[8px] bg-[#0E8784] pt-[72px] px-[48px] pb-[48px] flex flex-col items-center space-y-[56px]">
+
+                <img src="images/Combined Shape (3).svg" alt="combined-shape" class="w-[72px] h-[72px]">
+                <div class="text-center">
+                  <h3>Free shipping</h3>
+                  <p class="body opacity-80">We cover the cost and coffee is delivered fast. Peak freshness: guaranteed.</p>
+                </div>  
+
+              </div>
+
+            </div>
+        </section>
+
+           
+
+        <secttion class="space-y-[115px] pl-[177px] ">
+          <div class="mb-[32px] font-black text-2xl leading-[32px] text-grey">How it works</div>
+          <div class="grid grid-cols-3 gap-[95px]">
+            <div class="w-[285px] h-[355px]">
+              <div class="text-pale-orange font-black text-7xl mb-[38px]">01</div>
+              <h2 class="text-dark-blue font-black text-[32px] leading-[36px] mb-[42px]">Pick your <br>coffee</h2>
+              <p class="font-normal text-base leading-[26px] text-dark-blue">Select from our evolving range of artisan coffees. Our beans are ethically sourced and we pay fair prices for them. 
+              There are new coffees in all profiles every month for you to try out.</p>
+            </div>
+
+            <div class="w-[285px] h-[355px]">
+              <div class="text-pale-orange font-black text-7xl mb-[38px]">02</div>
+              <h2 class="text-dark-blue font-black text-[32px] leading-[36px] mb-[42px]">Choose the <br>frequency</h2>
+              <p class="font-normal text-base leading-[26px] text-dark-blue">Customize your order frequency, quantity, even your roast style and grind type. 
+                Pause, skip or cancel your subscription with no commitment through our online portal.</p>
+            </div>
+
+            <div class="w-[285px] h-[355px]">
+              <div class="text-pale-orange font-black text-7xl mb-[38px]">03</div>
+              <h2 class="text-dark-blue font-black text-[32px] leading-[36px] mb-[42px]">Receive and <br>enjoy!</h2>
+              <p class="font-normal text-base leading-[26px] text-dark-blue">We ship your package within 48 hours, freshly roasted. 
+                Sit back and enjoy award-winning world-class coffees curated to provide a distinct tasting experience.</p>
+            </div>
+            
+
+          </div>
+        </secttion>
+
+        
+    </main>
+   
+
+    <footer class="bg-[#2C343E] h-[120px] py-[47px] mt-[168px] container mx-auto flex justify-between mb-[88px]">
+
+      <div class="flex items-center pl-[85px] gap-[103px]">
+
+        <img src="/images/footer-logo.png" alt="coffeeroasters" class="w-[235px] h-[25px] ">
+          <nav>
+            <a href="/index.html" class="hover:text-[#0E8784]">HOME</a>
+            <a href="/about-us.html" class="hover:text-[#0E8784]">ABOUT US</a>
+            <a href="#" class="hover:text-[#0E8784]">CREATE YOUR PLAN</a>
+          </nav>
+
+      </div>
+
+      <div class="flex items-center gap-[24px] pr-[85px]">
+
+        <img src="images/facebook.svg" alt="facebook">
+        <img src="images/twitter.svg" alt="twitter">
+        <img src="images/instagram.svg" alt="instagram">
+
+      </div>
+
+    </footer>
+
+       
+
+    
+</body>
+</html>
